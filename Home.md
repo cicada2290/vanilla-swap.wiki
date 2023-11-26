@@ -11,7 +11,7 @@ XRP Ledgerで構築された分散型金融スワッププラットフォーム�
 - Liquidity
   - BackFinanceのプールにデポジットして収益を得ることができる。
 - Hooks
-  - 検討中
+  - 検討中(Blacklistが良さそう)
 
 ## 画面
 
