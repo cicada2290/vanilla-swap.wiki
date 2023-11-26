@@ -26,4 +26,5 @@ XRP Ledgerで構築された分散型金融スワッププラットフォーム�
 
 ## Hooks
 
-https://docs.xahau.network/
+- https://docs.xahau.network/
+- https://zenn.dev/tequ/articles/xrpl-hooks-starter
