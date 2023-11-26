@@ -23,6 +23,8 @@ XRP Ledgerで構築された分散型金融スワッププラットフォーム�
 |Liquidity pool|`/liquidity/pool`|ペアのプール詳細を表示|
 |Liquidity deposit|`/liquidity/deposit`|Deposit画面|
 |Liquidity withdraw|`/liquidity/withdraw`|Withdraw画面|
+|Admin create currency|`/admin/currency`|currencyを管理する画面|
+|Admin create pool|`/admin/pool`|poolを管理する画面|
 
 ## Hooks
 
