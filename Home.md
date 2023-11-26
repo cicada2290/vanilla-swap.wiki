@@ -12,3 +12,14 @@ XRP Ledgerで構築された分散型金融スワッププラットフォーム�
   - BackFinanceのプールにデポジットして収益を得ることができる。
 - Hooks
   - 検討中
+
+## 画面
+
+|画面|URL|詳細|
+|:---|:---|:---|
+|Home|`/`|Home画面|
+|Swap|`/swap`|Swap画面|
+|Liquidity|`/liquidity`|ペア一覧を表示|
+|Liquidity pool|`/liquidity/pool`|ペアのプール詳細を表示|
+|Liquidity deposit|`/liquidity/deposit`|Deposit画面|
+|Liquidity withdraw|`/liquidity/withdraw`|Withdraw画面|
