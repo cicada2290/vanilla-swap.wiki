@@ -23,3 +23,7 @@ XRP Ledgerで構築された分散型金融スワッププラットフォーム�
 |Liquidity pool|`/liquidity/pool`|ペアのプール詳細を表示|
 |Liquidity deposit|`/liquidity/deposit`|Deposit画面|
 |Liquidity withdraw|`/liquidity/withdraw`|Withdraw画面|
+
+## Hooks
+
+https://docs.xahau.network/
