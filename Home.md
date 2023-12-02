@@ -4,8 +4,12 @@
 
 XRP Ledgerで構築された分散型金融スワッププラットフォームです。
 
+## 特徴
+
 ## 機能
 
+- Connect Wallet
+  - Crossmark
 - Swap
   - XRPLでトークンを売買することができる。
 - Liquidity
